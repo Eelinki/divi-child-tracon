@@ -20,6 +20,10 @@ function divi_tracon_enqueue_scripts()
         null,
         true
     );
+
+    wp_localize_script('divi-tracon-js', 'traconThemeData', [
+        'themePath' => get_stylesheet_directory_uri(),
+    ]);
 }
 
 add_action('wp_enqueue_scripts', 'divi_tracon_enqueue_scripts');

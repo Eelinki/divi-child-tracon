@@ -155,3 +155,16 @@
     font-weight: 400;
     src: url('./static/fonts/Radley/radley-v24-latin-italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
+
+/* Tracon 2026 */
+
+.star-constellation {
+    position: absolute;
+    pointer-events: none;
+    z-index: 0;
+    animation: twinkle var(--duration) ease-in-out var(--delay) infinite;
+}
+@keyframes twinkle {
+    0%, 100% { opacity: var(--base-opacity); }
+    50% { opacity: var(--dim-opacity); }
+}
