@@ -1,0 +1,23 @@
+name: Build theme artifact
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          path: divi-child-tracon
+
+      - name: Upload theme artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: divi-child-tracon
+          path: divi-child-tracon
