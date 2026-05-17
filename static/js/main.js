@@ -19,9 +19,10 @@
         ];
 
         const page = document.body;
-        const count = 30;
+        const isMobile = window.matchMedia('(max-width: 600px)').matches;
+        const count = isMobile ? 12 : 30;
         const placed = [];
-        const minGap = 80;
+        const minGap = isMobile ? 40 : 80;
 
         function overlaps(x, y, size) {
             for (const p of placed) {
