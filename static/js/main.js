@@ -18,7 +18,9 @@
             'star_pattern_24.svg'
         ];
 
-        const page = document.body;
+        const container = document.createElement('div');
+        container.className = 'star-constellation-container';
+        document.body.appendChild(container);
         const isMobile = window.matchMedia('(max-width: 600px)').matches;
         const count = isMobile ? 12 : 30;
         const placed = [];
@@ -63,7 +65,7 @@
             img.style.setProperty('--duration', (3 + Math.random() * 4) + 's');
             img.style.setProperty('--delay', (Math.random() * 5) + 's');
             img.style.opacity = baseOpacity;
-            page.appendChild(img);
+            container.appendChild(img);
         }
     }
 
