@@ -158,6 +158,75 @@
 
 /* Tracon 2026 */
 
+/* Font sizes */
+h1 {
+    font-family: "Radley", sans-serif;
+    font-size: clamp(1.375rem, 2.5vw + 1rem, 1.875rem);
+    font-weight: 700;
+    font-style: normal;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-family: "Radley", sans-serif;
+    font-size: clamp(1.25rem, 2vw + 1rem, 1.75rem);
+    font-weight: 700;
+    font-style: normal;
+    padding-top: 35px;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-family: "Radley", sans-serif;
+    font-size: clamp(1.125rem, 1.5vw + 1rem, 1.4375rem);
+    font-weight: 750;
+    font-style: normal;
+    padding-top: 30px;
+    letter-spacing: 1px;
+}
+
+h4 {
+    font-family: "Radley", sans-serif;
+    font-size: clamp(0.9375rem, 1vw + 0.8rem, 1.0625rem);
+    font-weight: 750;
+    font-style: normal;
+    padding-top: 10px;
+    letter-spacing: 1px;
+}
+
+h4, h5, h6 {
+    font-family: "Radley", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+p {
+    font-family: 'Alegreya Sans', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.2rem;
+    letter-spacing: 0.7px;
+}
+
+a {
+    font-family: 'Alegreya Sans', sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.7px;
+}
+
+/* background */
+.bg-gradient {
+    background:
+            linear-gradient(90deg,
+            transparent 0%,
+            #0e1121 clamp(200px, 20%, 800px),
+            #0e1121 calc(100% - clamp(200px, 20%, 800px)),
+            transparent 100%
+            ),
+            url('static/images/2026/noise.svg') repeat;
+    background-size: auto, 200px 200px;
+}
 .star-constellation-container {
     position: absolute;
     top: 0;
@@ -166,7 +235,6 @@
     height: 100%;
     overflow: hidden;
     pointer-events: none;
-    z-index: 1;
 }
 .star-constellation {
     position: absolute;
