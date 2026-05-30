@@ -217,15 +217,20 @@ a {
 
 /* background */
 .bg-gradient {
-    background:
-            linear-gradient(90deg,
-            transparent 0%,
-            #0e1121 clamp(200px, 20%, 800px),
-            #0e1121 calc(100% - clamp(200px, 20%, 800px)),
-            transparent 100%
-            ),
-            url('static/images/2026/noise.svg') repeat;
-    background-size: auto, 200px 200px;
+    background: #0e1121;
+}
+@media (min-width: 601px) {
+    .bg-gradient {
+        background:
+                linear-gradient(90deg,
+                transparent 0%,
+                #0e1121 clamp(200px, 20%, 800px),
+                #0e1121 calc(100% - clamp(200px, 20%, 800px)),
+                transparent 100%
+                ),
+                url('static/images/2026/noise.svg') repeat;
+        background-size: auto, 200px 200px;
+    }
 }
 .star-constellation-container {
     position: absolute;
@@ -235,6 +240,11 @@ a {
     height: 100%;
     overflow: hidden;
     pointer-events: none;
+}
+@media (max-width: 600px) {
+    .star-constellation-container {
+        display: none;
+    }
 }
 .star-constellation {
     position: absolute;
